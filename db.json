@@ -1,0 +1,90 @@
+{
+  "users": [
+    {
+      "id": "user-543ad274-48b5-47ab-b43b-af8d6bb37347",
+      "username": "Krishan",
+      "password": "$2a$10$bAnjlE4T5C1X6naAyc1b/eXp7vXFmzW8XHUd9K0.aHl3/mNchnHiG",
+      "role": "sales_rep"
+    },
+    {
+      "id": "admin-da54ee39-c727-4e27-9644-a0066bb4032a",
+      "username": "admin",
+      "password": "$2a$10$n.HBoNv84teB/Kt4GbjGfeh8sJtWe4x2bJ6h7WbMjSWtMSoxwm7r6",
+      "role": "admin"
+    },
+    {
+      "id": "user-0541a61e-fc04-45fb-b282-27b1fe59bc42",
+      "username": "john_smith",
+      "password": "$2a$10$ehRWvcy2KxbM8S5ZTOmHJOzyFm0GP7wbRU54pm0QRdAPaNXjtZXpC",
+      "role": "sales_rep",
+      "createdAt": "2025-09-10T09:11:27.232Z",
+      "updatedAt": "2025-09-10T09:11:27.232Z"
+    }
+  ],
+  "leads": [
+    {
+      "id": "lead-1",
+      "firstName": "Alice",
+      "lastName": "Johnson",
+      "company": "TechCorp",
+      "email": "alice.Jjhonson@gmail.com",
+      "status": "Qualified",
+      "source": "Website",
+      "assignedTo": "Krishan",
+      "updatedAt": "2025-09-10T09:09:34.801Z"
+    },
+    {
+      "id": "lead-2",
+      "firstName": "Bob",
+      "lastName": "Williams",
+      "company": "DataSolutions",
+      "email": "bob.w@example.com",
+      "status": "Contacted",
+      "source": "Referral",
+      "assignedTo": null,
+      "updatedAt": "2025-09-10T09:11:02.323Z"
+    },
+    {
+      "id": "lead-3",
+      "firstName": "Charlie",
+      "lastName": "Davis",
+      "company": "Innovate Inc.",
+      "email": "charlie.d@gmail.com",
+      "status": "New",
+      "source": "Cold Call",
+      "assignedTo": "admin",
+      "updatedAt": "2025-09-10T09:08:13.554Z"
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-1",
+      "leadId": "lead-1",
+      "activityType": "Call",
+      "notes": "Introduced services. Interested in a demo.",
+      "timestamp": "2024-05-20T10:00:00Z"
+    },
+    {
+      "id": "act-2",
+      "leadId": "lead-1",
+      "activityType": "Email",
+      "notes": "Sent a follow-up email with pricing details.",
+      "timestamp": "2024-05-21T14:30:00Z"
+    },
+    {
+      "id": "act-3",
+      "leadId": "lead-2",
+      "activityType": "Meeting",
+      "notes": "Had a virtual demo. Bob seems keen on the Pro plan.",
+      "timestamp": "2024-05-22T11:00:00Z"
+    },
+    {
+      "id": "act-3df195fc-c325-4593-b3ea-ebb14a285908",
+      "leadId": "lead-1",
+      "activityType": "Meeting",
+      "notes": "Meeting for through discussion with a demo of product.",
+      "timestamp": "2025-09-10T09:03:12.733Z",
+      "createdBy": "Krishan"
+    }
+  ]
+}
