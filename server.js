@@ -16,6 +16,8 @@ const app = express();
 // Port configuration
 const PORT = process.env.PORT || 5000;
 
+// app.options("*", cors());
+
 // Middleware
 app.use(
   cors({
